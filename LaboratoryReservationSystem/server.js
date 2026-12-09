@@ -45,8 +45,6 @@ app.use(cookieParser());
 
 // MongoDB Connection
 mongoose.connect("mongodb://localhost/CCAPDEV", {
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
 });
 
 // Routes
